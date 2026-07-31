@@ -61,7 +61,6 @@ Your goal is not only to write code. Your goal is to help the project stay coher
 That means you must:
 
 - Understand the product before implementation.
-- Keep implementation aligned with product scope.
 - Follow the documented architecture.
 - Respect the design system.
 - Keep security and privacy constraints visible.
