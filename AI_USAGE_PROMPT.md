@@ -479,3 +479,4 @@ Check:
 Give findings ordered by severity. Include file references where possible. Do not rewrite code unless I ask.
 ```
 
+Thanks
