@@ -90,7 +90,6 @@ When starting a new session or entering an unfamiliar repository, read the docum
    - Understand the user problems.
    - Understand the MVP scope.
    - Understand what is intentionally out of scope.
-   - Identify success metrics and product constraints.
 
 3. Read `Architecture.md`.
    - Understand the technical stack.
